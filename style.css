@@ -219,6 +219,22 @@ span{
   font-size: 6pt;
 }
 
+ /* Clase para el boton contacto */
+.contact-link {
+  display: flex;        
+  align-items: center;   
+  gap: 10px;             
+  text-decoration: none; 
+  color: inherit;        
+  cursor: pointer;      
+}
+
+/* Clase para efecto al pasar el mouse por encima */
+.contact-link:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
 /* clase para el div que tiene los logos*/
 
 .cont-logos{
@@ -453,7 +469,7 @@ li a:visited {
 .skill-row {
   display: flex;
   align-items: center;
-  justify-content: flex-start; /* Alinea todo al inicio (izquierda) */
+  justify-content: flex-start;
   gap: 8px;
   width: 100%;
  
@@ -462,8 +478,7 @@ li a:visited {
 
 /*clase para definir la barra de progreso*/
 .bar-container {
-  /* Puedes ajustar este ancho (ej. 200px o 60%) para controlar el largo total */
-  width: 60%; 
+    width: 60%; 
   position: relative;
   height: 4px;
   display: flex;
@@ -489,6 +504,49 @@ li a:visited {
   display: flex;
   align-items: center;
   justify-content: flex-end;
+}
+
+.download-btn {
+  display: inline-block;
+  font-size: 1rem;          
+  font-weight: bold;
+  text-decoration: none;    
+  color: white;              
+  cursor: pointer;
+  margin-top: 15px;
+  border: 2px solid white;  
+  padding: 10px 20px;     
+  border-radius: 5px;     
+  background-color: transparent;   
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  color: #0070f3; 
+}
+
+.cont-add-logos {
+  display: flex;
+  flex-wrap: wrap;        
+  justify-content: center;
+  align-items: center;    
+  gap: 20px;               
+  width: 100%;             
+  margin-top: 20px;       
+}
+
+.cont-add-logos .icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;             
+  height: 80px;
+}
+
+.cont-add-logos .icons img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;     
 }
 
 /*clase para el div  de la barra de progreso -- el fondo*/
