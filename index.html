@@ -4,38 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./content.js">
-  
+    <link rel="stylesheet" href="./style.css"> 
+   
 </head>
-<body>
-    
-    <header>
-        <div>
-            <img src="./logo z.png" class="logo_z">
-        </div>
+<body>    
+    <header class="bg-red-200">        
+        <img src="./logo z.png" class="logo_z">
         <ul>
             <li><a href="#conversar"> ABOUT</a></li>
             <li><a href="#Skills"> SKILLS </a></li>
             <li><a href="#adSkills">PROJECTS </a></li>
         </ul>   
-         
-        <div class="contact-container">
-            <a href="https://wa.me/522444455822?text=Hola!%20Vi%20tu%20portafolio%20y%20me%20gustaría%20ponerme%20en%20contacto%20contigo."
+        <div>
+            <button id="btnModes" class="btnMode">🌙 Modo oscuro</button>
+        </div>        
+        <div class="contact-container">            
+            <a href="https://wa.me/522491743841?text=Hola!%20Vi%20tu%20portafolio%20y%20me%20gustaría%20ponerme%20en%20contacto%20contigo."
             target="_blank" 
             rel="noopener noreferrer" 
             class="contact-link">       
             <span class="contact-label">Contact</span>       
             </a>
             <img src="./circle.png" alt="Contact Icon" class="contact-image">
-        </div>
-    
-    </header>
-
-  
+        </div>    
+    </header>  
     <div class="sectionfirst">   
         <div class="card left-card">
-            <span>Client Review From <br> Australia<span>
+            <span>Client Review From <br> Australia</span>
             <p>Information about review</p>
         </div>
         <div class="content-wr">
@@ -49,14 +44,13 @@
                 <img id="meimg" src="./me.jpg.jpeg">
         </div>
         <div class="card right-card">
-            <SPAN>MY EXPERTISE</SPAN>
-
+            <span>MY EXPERTISE</span>
             <div class="skill-row">
                 <span class="skill-label">BACKEND</span>
                 <div class="bar-container">
                   <div class="bar-background"></div>
-                  <div class="bar-active" style="width: 85%;">
-                      <div class="progress-dot"></div>
+                      <div class="bar-active" style="width: 85%;">
+                          <div class="progress-dot"></div>
                   </div>
                 </div>
                 <span class="skill-value">85%</span>
@@ -81,13 +75,9 @@
                 </div>
                 <span class="skill-value">95%</span>
             </div>                             
-        </div>
-    
-           
-            
+        </div>                  
         <h4>SHOW MY PROJECTS</h4>
-    </div>
-    
+    </div>    
 
     <div class="sectiond">         
         <div>
@@ -100,15 +90,10 @@
         
         <img  class="img_orange" src="./me_orange.jpeg">
         <img  class="img_dark" src="./me_black.jpeg">
-        <img  class="img_gray" src="./me-gray.jpeg">
-        
-        
-        
-           
+        <img  class="img_gray" src="./me-gray.jpeg">          
         </div>
         <h4>SHOW MY PROJECTS</h4>
-
-       <div class="skills">
+        <div class="skills">
             <h3 id="Skills">MY SKILLS</h3>
             <div class="cont-logos" id="logos-container">
                 <div class="experiencia">
@@ -117,32 +102,25 @@
                     <a href="./CV Zurisadai HS.pdf" download="Mi_CV.pdf" class="download-btn">DOWNLOAD MY CV</a>
                 </div>
             </div>
-        </div>
-
-        
+        </div>        
         <div class="skills">
             <h3 id="adSkills">ADDITIONAL SKILLS</h3>
             <div class="cont-add-logos" id="additional-logos-container">
                 </div>
         </div>
-        
-
-        <div class="skills">
+            <div class="skills">
             <div class="contfin">
                 <p>THE WORKS <br> CLOSEST TO<br>MY HEART</p> 
-                
-
                 <div class="iconslast"><img src="./LOGO JIRA.jpeg"></div>
                 <div class="iconslast"><img src="./LOGO ELASTIC.png"></div>
                 <div class="iconslast"><img src="./LOGO DYNA.png"></div>
             </div>
             <div class="contlast"><h4 class="abajo">SHOW MY PROJECTS</h4></div>
         </div>
-
         <div class="divlast">
             <h5 id="conversar">LET'S HAVE A CHAT</h5>
-            <INPUT placeholder="YOUR NAME"></INPUT>
-            <INPUT placeholder="EMAIL ADRESS"></INPUT>
+            <input placeholder="YOUR NAME"></input>
+            <input placeholder="EMAIL ADRESS"></input>
             <textarea placeholder="CHAT HERE"></textarea>
             <button class="button" >SUBMIT HERE</button>  
         </div>

@@ -10,7 +10,7 @@ const imagenesSkills = [
 ];
 
 const contenedorLogos = document.getElementById('logos-container');
-const divExperiencia = contenedorLogos.querySelector('.experiencia');
+const divExperiencia = contenedorLogos.querySelector('experiencia');
 
 imagenesSkills.forEach(ruta => {
     const divIcon = document.createElement('div');
@@ -43,4 +43,16 @@ additionalSkillsLogos.forEach(ruta => {
 
     iconDiv.appendChild(img);
     addContainer.appendChild(iconDiv); 
+});
+
+
+const modes = document.getElementById('btnModes');
+
+btnModes.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');    
+    if (document.body.classList.contains('dark-mode')) {
+        btnModes.textContent = '☀️ Modo claro';
+    } else {
+        btnModes.textContent = '🌙 Modo oscuro';
+    }
 });
